@@ -10,6 +10,7 @@ import {
 } from "@/shared/components/ui/dialog"
 
 import { useOnboarding } from "../../hooks/useOnboarding"
+import { useVideoPrefetch } from "../../hooks/useVideoPrefetch"
 import { StepIndicator } from "../common/StepIndicator"
 import { SkipLink } from "../common/SkipLink"
 import { WelcomeScreen } from "../views/WelcomeScreen"
@@ -60,6 +61,8 @@ export function OnboardingModal({ open: openProp, onOpenChange }: OnboardingModa
     goPrev,
     restart,
   } = useOnboarding()
+
+  useVideoPrefetch(currentStep)
 
   const isControlled = openProp !== undefined
   const isOpen = isControlled ? openProp : storeIsOpen

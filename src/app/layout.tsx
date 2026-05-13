@@ -25,6 +25,10 @@ export default function RootLayout({
       suppressHydrationWarning
       className={cn("antialiased", fontMono.variable, "font-sans", plusJakarta.variable)}
     >
+      <head>
+        {/* Preload the first onboarding video — needed immediately when the modal opens */}
+        <link rel="preload" as="video" href="/vid1.mp4" type="video/mp4" />
+      </head>
       <body>
         <ThemeProvider>{children}</ThemeProvider>
       </body>
