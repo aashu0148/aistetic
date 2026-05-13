@@ -102,7 +102,7 @@ export function OnboardingModal({ open: openProp, onOpenChange }: OnboardingModa
         <DialogTitle className="sr-only">FotoStock Bulk Upload Onboarding</DialogTitle>
 
         {/* ── Persistent top bar ─────────────────────────────────────────── */}
-        <div className="flex items-center justify-between px-10 pt-8 pb-4 shrink-0 bg-white">
+        <div className="flex items-center justify-between px-10 pt-5 pb-4 shrink-0 bg-white">
           <StepIndicator currentStep={currentStep} totalSteps={totalSteps} />
           <button
             onClick={close}
@@ -124,7 +124,7 @@ export function OnboardingModal({ open: openProp, onOpenChange }: OnboardingModa
               animate="center"
               exit="exit"
               transition={transition}
-              className="flex w-full h-full"
+              className="flex flex-col-reverse md:flex-row w-full h-full"
             >
               {renderView()}
             </motion.div>

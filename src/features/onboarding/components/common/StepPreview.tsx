@@ -12,8 +12,8 @@ interface StepPreviewProps {
 export function StepPreview({ step }: StepPreviewProps) {
   if (step.videoSrc) {
     return (
-      <div className="flex flex-1 items-center justify-center bg-brand-surface p-1">
-        <div className="w-full max-w-xl rounded-xl overflow-hidden shadow-sm aspect-video">
+      <div className="flex shrink-0 h-44 md:flex-1 md:h-auto items-center justify-center bg-brand-surface p-4">
+        <div className="w-full max-w-xl max-h-full rounded-xl overflow-hidden shadow-sm aspect-video">
           <video
             key={step.videoSrc}
             src={step.videoSrc}
@@ -30,8 +30,8 @@ export function StepPreview({ step }: StepPreviewProps) {
 
   if (step.imageSrc) {
     return (
-      <div className="flex flex-1 items-center justify-center bg-brand-surface p-6">
-        <div className="relative w-full max-w-xl rounded-xl overflow-hidden shadow-sm">
+      <div className="flex shrink-0 h-44 md:flex-1 md:h-auto items-center justify-center bg-brand-surface p-4">
+        <div className="relative w-full max-w-xl max-h-full rounded-xl overflow-hidden shadow-sm">
           <Image
             src={step.imageSrc}
             alt=""
@@ -45,7 +45,7 @@ export function StepPreview({ step }: StepPreviewProps) {
   }
 
   return (
-    <div className="flex flex-1 items-center justify-center bg-brand-surface">
+    <div className="flex shrink-0 h-44 md:flex-1 md:h-auto items-center justify-center bg-brand-surface">
       <PlaceholderIllustration variant={step.placeholderVariant} />
     </div>
   )

@@ -19,6 +19,7 @@ export interface OnboardingStep {
   placeholderVariant: PlaceholderVariant
   videoSrc?: string
   imageSrc?: string
+  steps?: string[]
   hasTipBox?: boolean
   tipBoxContent?: string
 }
